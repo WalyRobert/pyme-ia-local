@@ -1,3 +1,5 @@
+![PymeIA Local](pyme-ia-local-banner.jpeg)
+
 # 🔒 PymeIA Local
 
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)
